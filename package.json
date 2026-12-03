@@ -1,0 +1,16 @@
+{
+  "name": "imax-discovery-stremio-addon",
+  "version": "1.0.0",
+  "description": "Discover IMAX, IMAX Enhanced and Open Matte movie releases in Stremio.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.10"
+  }
+}
